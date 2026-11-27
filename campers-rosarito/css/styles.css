@@ -1051,7 +1051,7 @@ dialog.lb[open] {
   display: block;
   width: 100%;
 
-  aspect-ratio: 4/3;
+  aspect-ratio: var(--ar, 4/3);
   padding: 0;
   border: 0;
   border-radius: 12px;
@@ -1074,14 +1074,10 @@ dialog.lb[open] {
   bottom: 0.6rem;
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
-  background: rgba(11, 34, 57, 0.88);
-  color: #fff;
-  font: 600 0.85rem var(--fb);
-  white-space: nowrap;
-}
-.proc-steps li:last-child .proc-tag {
   background: var(--orange);
   color: #1b1206;
+  font: 600 0.85rem var(--fb);
+  white-space: nowrap;
 }
 @media (max-width: 640px) {
   .proc-steps {

@@ -23,17 +23,12 @@ const grupo = (cat, titulo, prefijo, n) => ({
   titulo,
 });
 
-// proceso("carroceria/puerta", "Título") -> puerta_01.jpg, puerta_02.jpg, puerta_03.jpg con etiquetas Antes / Proceso / Después
-const proceso = (
+// proceso("carroceria/puerta", "Título")     -> detecta solas puerta_01.jpg, puerta_02.jpg… (de 1 a 6 fotos)
+// proceso("carroceria/puerta", "Título", 2)  -> fuerza 2 fotos, sin detectar
+const proceso = (prefijo, titulo, n) => ({
+  titulo,
   prefijo,
-  titulo,
-  etiquetas = ["Antes", "Proceso", "Después"],
-) => ({
-  titulo,
-  etapas: etiquetas.map((etiqueta, i) => ({
-    src: `${prefijo}_${String(i + 1).padStart(2, "0")}.jpg`,
-    etiqueta,
-  })),
+  n: Array.isArray(n) ? n.length : n,
 });
 
 const SITE = {
