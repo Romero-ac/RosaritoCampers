@@ -32,9 +32,8 @@ const proceso = (prefijo, titulo, n) => ({
 });
 
 const SITE = {
-  // ⚠ PROVISIONAL: reemplaza por los datos reales del negocio
-  whatsapp: "6616162459", // formato internacional sin "+": 52XXXXXXXXXX
-  telefono: "661 616 2459", // como quieres que se vea, ej. "661 000 0000"
+  whatsapp: "6616162459",
+  telefono: "661 616 2459",
   facebook:
     "https://www.facebook.com/profile.php?id=61580969190103&sk=followers&locale=es_LA", // pon aquí la URL de la página
   direccion:
@@ -103,19 +102,14 @@ const SITE = {
     // Carrocería
     {
       id: "carroceria",
-      titulo: "Trabajos de carrocería" /* ...lo que ya tienes... */,
+      titulo: "Trabajos de carrocería",
       fotos: [],
       color: "#1a4a6b",
+      texto: "",
       trabajos: [
         proceso("carroceria/02g", "Reparación de puerta"),
         proceso("carroceria/01g", "Pintado de techo"),
         proceso("carroceria/03g", "Reparación de parte trasera del coche"),
-        /*proceso("carroceria/puerta", "Puerta con pintura nueva", [
-          "Antes",
-          "Lijado",
-          "Pintura",
-          "Después",
-        ]),*/
       ],
     },
   ],
