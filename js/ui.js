@@ -28,6 +28,7 @@ const NAV = [
   ["Galería", "galeria.html"],
   ["Contacto", "index.html#contacto"],
   ["Nosotros", "nosotros.html"],
+  ["Ubicación", "index.html#direccion"],
 ];
 const here = location.pathname.split("/").pop() || "index.html";
 
